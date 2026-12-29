@@ -49,8 +49,8 @@ Embedded C implementation of a speech encryption scheme on the **NUCLEO-H755ZI-Q
 
 ## Team
 
-Kumar Rishi, Rohan Kumar Singh, Siddhant Gaurav Mishra, Aditya Goswami
+Aditya Goswami, Kumar Rishi, Rohan Kumar Singh, Siddhant Gaurav Mishra
 
-Supervisor: Dr. Balraj Singh. Co-supervisor: Dr. Mangal Deep Gupta.
+Supervisor: Dr. Mangal Deep Gupta.
 
 B.Tech final year project, Electronics and Communication Engineering, UIET, Babasaheb Bhimrao Ambedkar University, Lucknow (2026).
