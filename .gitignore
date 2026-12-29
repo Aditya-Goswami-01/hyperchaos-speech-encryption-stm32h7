@@ -1,0 +1,15 @@
+Debug/
+Release/
+.metadata/
+*.o
+*.elf
+*.map
+*.list
+__pycache__/
+*.wav
+*.mp3
+*.zip
+signals.csv
+speech_encryption_results.csv
+prng*.txt
+sbox_full.txt
